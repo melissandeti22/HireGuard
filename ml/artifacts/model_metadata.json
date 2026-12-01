@@ -1,0 +1,368 @@
+{
+  "model_version": "rf-stylometric-v1.0.0-202611290935",
+  "schema_version": "1.0.0",
+  "trained_at_utc": "2026-11-29T09:37:29.733499+00:00",
+  "dataset_file": "hireguard_combined_dataset.csv",
+  "random_seed": 42,
+  "smote_applied_in_cv": true,
+  "shap_explainer_serialized": true,
+  "shap_mean_abs_importance": {
+    "ttr": 0.073166,
+    "avg_word_length": 0.059864,
+    "hapax_legomena_ratio": 0.024489,
+    "vague_promising_freq": 0.075116,
+    "avg_sentence_len": 0.051091,
+    "sentence_len_variance": 0.039126,
+    "imperative_freq": 0.070777,
+    "exclamation_density": 0.030445,
+    "capitalization_ratio": 0.0332,
+    "free_email_flag": 0.013396,
+    "flesch_kincaid": 0.015845,
+    "gunning_fog": 0.01849
+  },
+  "feature_names": [
+    "ttr",
+    "avg_word_length",
+    "hapax_legomena_ratio",
+    "vague_promising_freq",
+    "avg_sentence_len",
+    "sentence_len_variance",
+    "imperative_freq",
+    "exclamation_density",
+    "capitalization_ratio",
+    "free_email_flag",
+    "flesch_kincaid",
+    "gunning_fog"
+  ],
+  "decision_threshold": 0.5,
+  "score_definition_nfr07": "Proportion of decision trees in the Random Forest ensemble voting 'Fraudulent'.",
+  "best_hyperparameters": {
+    "class_weight": "balanced_subsample",
+    "max_depth": null,
+    "min_samples_leaf": 1,
+    "n_estimators": 250
+  },
+  "cv_best_f1": 0.4993,
+  "split_summary": {
+    "train_rows": 13016,
+    "test_rows": 3233,
+    "train_fraud_count": 671,
+    "test_fraud_count": 146
+  },
+  "overall_test_benchmarks_nfr08": {
+    "majority_baseline": {
+      "n_samples": 3233,
+      "n_fraud": 146,
+      "accuracy": 0.9548,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1_score": 0.0,
+      "roc_auc": 0.5,
+      "pr_auc": 0.0452,
+      "confusion_matrix": [
+        [
+          3087,
+          0
+        ],
+        [
+          146,
+          0
+        ]
+      ]
+    },
+    "logistic_regression": {
+      "n_samples": 3233,
+      "n_fraud": 146,
+      "accuracy": 0.8042,
+      "precision": 0.1282,
+      "recall": 0.5753,
+      "f1_score": 0.2097,
+      "roc_auc": 0.7677,
+      "pr_auc": 0.2748,
+      "confusion_matrix": [
+        [
+          2516,
+          571
+        ],
+        [
+          62,
+          84
+        ]
+      ]
+    },
+    "random_forest": {
+      "n_samples": 3233,
+      "n_fraud": 146,
+      "accuracy": 0.9465,
+      "precision": 0.4161,
+      "recall": 0.4589,
+      "f1_score": 0.4365,
+      "roc_auc": 0.867,
+      "pr_auc": 0.4745,
+      "confusion_matrix": [
+        [
+          2993,
+          94
+        ],
+        [
+          79,
+          67
+        ]
+      ]
+    }
+  },
+  "subset_test_benchmarks_nfr08": {
+    "emscad_test": {
+      "random_forest": {
+        "n_samples": 3152,
+        "n_fraud": 138,
+        "accuracy": 0.9451,
+        "precision": 0.3856,
+        "recall": 0.4275,
+        "f1_score": 0.4055,
+        "roc_auc": 0.8583,
+        "pr_auc": 0.4287,
+        "confusion_matrix": [
+          [
+            2920,
+            94
+          ],
+          [
+            79,
+            59
+          ]
+        ]
+      },
+      "logistic_regression": {
+        "n_samples": 3152,
+        "n_fraud": 138,
+        "accuracy": 0.8096,
+        "precision": 0.1238,
+        "recall": 0.5507,
+        "f1_score": 0.2021,
+        "roc_auc": 0.7591,
+        "pr_auc": 0.2191,
+        "confusion_matrix": [
+          [
+            2476,
+            538
+          ],
+          [
+            62,
+            76
+          ]
+        ]
+      },
+      "majority_baseline": {
+        "n_samples": 3152,
+        "n_fraud": 138,
+        "accuracy": 0.9562,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "roc_auc": 0.5,
+        "pr_auc": 0.0438,
+        "confusion_matrix": [
+          [
+            3014,
+            0
+          ],
+          [
+            138,
+            0
+          ]
+        ]
+      }
+    },
+    "kenya_test": {
+      "random_forest": {
+        "n_samples": 81,
+        "n_fraud": 8,
+        "accuracy": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1_score": 1.0,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            73,
+            0
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "logistic_regression": {
+        "n_samples": 81,
+        "n_fraud": 8,
+        "accuracy": 0.5926,
+        "precision": 0.1951,
+        "recall": 1.0,
+        "f1_score": 0.3265,
+        "roc_auc": 1.0,
+        "pr_auc": 1.0,
+        "confusion_matrix": [
+          [
+            40,
+            33
+          ],
+          [
+            0,
+            8
+          ]
+        ]
+      },
+      "majority_baseline": {
+        "n_samples": 81,
+        "n_fraud": 8,
+        "accuracy": 0.9012,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1_score": 0.0,
+        "roc_auc": 0.5,
+        "pr_auc": 0.0988,
+        "confusion_matrix": [
+          [
+            73,
+            0
+          ],
+          [
+            8,
+            0
+          ]
+        ]
+      }
+    }
+  },
+  "free_email_ablation_dr04": {
+    "removed_feature": "free_email_flag",
+    "remaining_features": [
+      "ttr",
+      "avg_word_length",
+      "hapax_legomena_ratio",
+      "vague_promising_freq",
+      "avg_sentence_len",
+      "sentence_len_variance",
+      "imperative_freq",
+      "exclamation_density",
+      "capitalization_ratio",
+      "flesch_kincaid",
+      "gunning_fog"
+    ],
+    "metrics": {
+      "n_samples": 3233,
+      "n_fraud": 146,
+      "accuracy": 0.9443,
+      "precision": 0.3988,
+      "recall": 0.4589,
+      "f1_score": 0.4268,
+      "roc_auc": 0.8659,
+      "pr_auc": 0.4694,
+      "confusion_matrix": [
+        [
+          2986,
+          101
+        ],
+        [
+          79,
+          67
+        ]
+      ]
+    }
+  },
+  "reference_verification_samples_nfr12": [
+    {
+      "feature_vector": [
+        0.5331,
+        5.0757,
+        0.3959,
+        0.3155,
+        31.45,
+        547.4475,
+        5.0,
+        0.1924,
+        0.0506,
+        0.0,
+        13.4722,
+        15.5557
+      ],
+      "expected_tree_vote_score": 0.016,
+      "expected_label": "Legitimate"
+    },
+    {
+      "feature_vector": [
+        0.5817,
+        6.6536,
+        0.3725,
+        0.0,
+        38.25,
+        2515.6875,
+        0.0,
+        0.0,
+        0.0845,
+        0.0,
+        22.1251,
+        26.1511
+      ],
+      "expected_tree_vote_score": 0.084,
+      "expected_label": "Legitimate"
+    },
+    {
+      "feature_vector": [
+        0.6719,
+        5.1979,
+        0.5469,
+        0.5208,
+        12.0,
+        69.375,
+        0.0,
+        0.081,
+        0.0401,
+        0.0,
+        10.7247,
+        13.94
+      ],
+      "expected_tree_vote_score": 0.14,
+      "expected_label": "Legitimate"
+    },
+    {
+      "feature_vector": [
+        0.7538,
+        5.2231,
+        0.5769,
+        2.3077,
+        10.8333,
+        46.9722,
+        0.0,
+        0.4756,
+        0.0399,
+        0.0,
+        9.2045,
+        11.6358
+      ],
+      "expected_tree_vote_score": 0.304,
+      "expected_label": "Legitimate"
+    },
+    {
+      "feature_vector": [
+        0.53,
+        6.4513,
+        0.3975,
+        0.0,
+        120.25,
+        6771.1875,
+        0.0,
+        0.0,
+        0.0427,
+        0.0,
+        16.8026,
+        18.8904
+      ],
+      "expected_tree_vote_score": 0.324,
+      "expected_label": "Legitimate"
+    }
+  ]
+}

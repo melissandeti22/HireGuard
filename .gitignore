@@ -1,0 +1,15 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+*.db
+*.sqlite
+*.sqlite3
+instance/
+frontend/node_modules/
+.backup_step1_2/
+.backup_step3_frontend/
+.DS_Store
+Thumbs.db
